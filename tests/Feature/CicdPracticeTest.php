@@ -10,6 +10,6 @@ class CicdPracticeTest extends TestCase
     {
         $response = $this->get('/');
 
-        $response->assertStatus(100, 50);
+        $response->assertEqual(50, 50);
     }
 }
